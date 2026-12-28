@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "lang": "ko",
+ "version": "1.0.0",
+ "release_tag": "voice-ko-v1.0.0",
+ "base_url": "https://github.com/leeyonghe/detective/releases/download/voice-ko-v1.0.0/",
+ "format": "ogg/vorbis",
+ "packs": [
+  {
+   "id": "common",
+   "file": "voice_ko_common.zip",
+   "size": 5140538,
+   "sha256": "497bdc2f0dcba7bdac2133a5ca4e83b5f8557a67825ed5764689c2f8b5b1bb3d",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 271
+  },
+  {
+   "id": "part1",
+   "file": "voice_ko_part1.zip",
+   "size": 3181448,
+   "sha256": "3eb2be4494a14f2b73e3d7547e796462bebf257427a893be629f67df2c0b1ab7",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "clips": 192
+  },
+  {
+   "id": "part2",
+   "file": "voice_ko_part2.zip",
+   "size": 2313014,
+   "sha256": "97bebc3adb2fe5d5fd2fe66d4f58c4f47d7ff27ec4979182ea3395df1a33726a",
+   "episodes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "clips": 126
+  },
+  {
+   "id": "part3",
+   "file": "voice_ko_part3.zip",
+   "size": 1954158,
+   "sha256": "491eae2e549a40d3a9ddb4ff662a69790bf6ee1abe9710d99f2dc0a987519d7e",
+   "episodes": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 104
+  }
+ ]
+}
