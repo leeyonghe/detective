@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "lang": "pt",
+ "version": "1.0.0",
+ "release_tag": "voice-pt-v1.0.0",
+ "base_url": "https://github.com/leeyonghe/detective/releases/download/voice-pt-v1.0.0/",
+ "format": "ogg/vorbis",
+ "packs": [
+  {
+   "id": "common",
+   "file": "voice_pt_common.zip",
+   "size": 5786639,
+   "sha256": "d59e65aaef4b2801f5f4e43f67adadf6cce74dbd89333b0474fb5b1c6bc57312",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 271
+  },
+  {
+   "id": "part1",
+   "file": "voice_pt_part1.zip",
+   "size": 3516700,
+   "sha256": "1dc9e2647e788e8cb406d5ba1f23abccaab44995fa3bf9bc23be56b8ef05c9b4",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "clips": 192
+  },
+  {
+   "id": "part2",
+   "file": "voice_pt_part2.zip",
+   "size": 2526924,
+   "sha256": "c4b4c6183c09ea8957bc813d7b340921390a0566b4605c90e3508724471cab0b",
+   "episodes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "clips": 126
+  },
+  {
+   "id": "part3",
+   "file": "voice_pt_part3.zip",
+   "size": 2163677,
+   "sha256": "d60f87e0b690cdf6cdb2d3adb181f10fe9ef68f23e6e0a738ee7e3fd6b8d4d13",
+   "episodes": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 104
+  }
+ ]
+}
