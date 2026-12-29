@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "lang": "ru",
+ "version": "1.0.0",
+ "release_tag": "voice-ru-v1.0.0",
+ "base_url": "https://github.com/leeyonghe/detective/releases/download/voice-ru-v1.0.0/",
+ "format": "ogg/vorbis",
+ "packs": [
+  {
+   "id": "common",
+   "file": "voice_ru_common.zip",
+   "size": 5587585,
+   "sha256": "7f3077d3f8d08d162e4a0b65730d23acbf52447a80be74ffd774b46e6c8b1cb6",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 271
+  },
+  {
+   "id": "part1",
+   "file": "voice_ru_part1.zip",
+   "size": 3461445,
+   "sha256": "d6e5fcb7d05c909b2b4f46293334a2837ccdfb33312011ba87c796d286d7fc5d",
+   "episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "clips": 192
+  },
+  {
+   "id": "part2",
+   "file": "voice_ru_part2.zip",
+   "size": 2430039,
+   "sha256": "33e01ac698c73250780346f188a2f5699e2163f4857d982872833715fb83214e",
+   "episodes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "clips": 126
+  },
+  {
+   "id": "part3",
+   "file": "voice_ru_part3.zip",
+   "size": 2182002,
+   "sha256": "df078a3dcf0db67341ee650ac7da775766c459e63ee8e7cab26c6399fc41e042",
+   "episodes": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "clips": 104
+  }
+ ]
+}
